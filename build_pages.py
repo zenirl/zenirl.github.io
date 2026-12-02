@@ -346,7 +346,7 @@ GAMES: list[Game] = [
     Game(
         slug="brick-breaker",
         name="Brick Breaker",
-        package=None,
+        package="com.zenirl.brick",
         category="Arcade",
         schema_category="GameApplication",
         short_desc="Brick breaker for Wear OS. The crown orbits the paddle around the rim; tap to launch. Concentric brick rings, power-ups, offline.",
@@ -431,7 +431,7 @@ GAMES: list[Game] = [
     Game(
         slug="crown-fishing",
         name="Crown Fishing",
-        package=None,
+        package="com.zenirl.reel",
         category="Casual",
         schema_category="GameApplication",
         short_desc="Fishing game for Wear OS. Tap to cast, feel the bite, then spin the crown to reel — ease off when the line strains or it snaps.",
@@ -557,7 +557,7 @@ GAMES: list[Game] = [
     Game(
         slug="beacon",
         name="Beacon",
-        package=None,
+        package="com.zenirl.beacon",
         category="Puzzle",
         schema_category="GameApplication",
         short_desc="Lighthouse puzzle for Wear OS. Swing the beam with the crown and guide ships safely to the quay. 24 nights, four seas. Free and offline.",
@@ -591,7 +591,7 @@ GAMES: list[Game] = [
     Game(
         slug="orbital",
         name="Orbital",
-        package=None,
+        package="com.zenirl.orbital",
         category="Puzzle",
         schema_category="GameApplication",
         short_desc="Slingshot puzzle for Wear OS. Orbit planets, let go at the right moment and fly your comet home. 24 star systems. Free and offline.",
@@ -625,7 +625,7 @@ GAMES: list[Game] = [
     Game(
         slug="echo",
         name="Echo",
-        package=None,
+        package="com.zenirl.echo",
         category="Puzzle",
         schema_category="GameApplication",
         short_desc="Sonar dive for Wear OS. Steer a tiny sub through a black abyss by sonar, touch and sound. 24 dives across four depth zones. Free and offline.",
@@ -661,7 +661,7 @@ GAMES: list[Game] = [
     Game(
         slug="firefly",
         name="Firefly",
-        package=None,
+        package="com.zenirl.firefly",
         category="Casual",
         schema_category="GameApplication",
         short_desc="Night-time herding game for Wear OS. Walk a lantern and lead a swarm of fireflies into their jars. 24 nights, four scenes. Free and offline.",
@@ -926,7 +926,6 @@ def render_game(g: Game) -> str:
       <div class="brand"><a href="/">ZenIRL</a></div>
       <nav aria-label="Primary">
         <a href="{nav_href}">{nav_label}</a>
-        <a href="/#coming-soon">Coming soon</a>
         <a href="/about/">About</a>
         <a href="https://x.com/zenIRL_" rel="noopener" target="_blank" aria-label="ZenIRL on X (opens in a new tab)">@zenIRL_</a>
       </nav>
