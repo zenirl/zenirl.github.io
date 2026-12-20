@@ -8,7 +8,6 @@
   <link rel="canonical" href="https://zenirl.github.io/">
   <meta name="theme-color" content="#1A1A1A">
   <link rel="stylesheet" href="/assets/css/styles.css">
-  <link rel="preload" as="image" href="/assets/games/crown-darts/screenshot-1.webp" type="image/webp" fetchpriority="high">
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
 
   <!-- Open Graph / Twitter -->
@@ -47,8 +46,9 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="/assets/css/catalog.css">
 </head>
-<body>
+<body class="catalog-home">
   <a href="#main" class="skip-link">Skip to content</a>
 
   <header class="site-header">
@@ -56,7 +56,7 @@
       <div class="brand"><a href="/">ZenIRL</a></div>
       <nav aria-label="Primary">
         <a href="#available">Games</a>
-        <a href="#apps">Apps</a>
+        <a href="#apps">Watch Apps</a>
         <a href="/about/">About</a>
         <a href="https://x.com/zenIRL_" rel="noopener" target="_blank" aria-label="ZenIRL on X (opens in a new tab)">@zenIRL_</a>
       </nav>
@@ -65,337 +65,228 @@
 
   <main id="main">
 
-    <section class="home-hero" aria-labelledby="hero-h">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">ZenIRL · Wear OS</p>
-          <h1 id="hero-h">Games built for the round screen.</h1>
-          <p class="lede">Small games and apps for Wear OS. Play with a crown, haptics or touch, depending on the game. Everything works offline.</p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="#available">Play on Wear OS</a>
-            <a class="btn btn-secondary" href="https://x.com/zenIRL_" rel="noopener" target="_blank">Follow @zenIRL_ on X<span class="visually-hidden"> (opens in a new tab)</span></a>
-          </div>
-          <ul class="values" aria-label="What every game is">
-            <li><strong>Offline.</strong> Works on a plane.</li>
-            <li><strong>No ads.</strong> No IAP.</li>
-            <li><strong>No tracking.</strong> No analytics, no internet.</li>
-            <li><strong>Standalone.</strong> No phone required.</li>
-          </ul>
-        </div>
-        <div class="hero-art">
-          <div class="watch-cluster" id="watch-cluster">
-          <div class="watch watch-1"><figure class="bezel"><img src="/assets/games/crown-darts/screenshot-1.webp" alt="Crown Darts: a dartboard numbered 1 to 20 with a dart landed and the score above it" width="480" height="480" fetchpriority="high" decoding="async"><span class="sheen"></span></figure></div>
-          <div class="watch watch-2"><figure class="bezel"><img src="/assets/games/helix-drop/screenshot-1.webp" alt="Helix Drop: blue spiral rings around a green core, ball at the top" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure></div>
-          <div class="watch watch-3"><figure class="bezel"><img src="/assets/games/haptic-beat/screenshot-2.webp" alt="Haptic Beat: a large purple ring closing on a centre pad mid-round" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure></div>
-          <div class="watch watch-4"><figure class="bezel"><img src="/assets/games/crown-pinball/screenshot-3.webp" alt="Crown Pinball: a ball leaving a cyan paddle toward red and yellow bumpers" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure></div>
-          <div class="watch watch-5"><figure class="bezel"><img src="/assets/games/memory-buzz/screenshot-2.webp" alt="Memory Buzz: four colour quadrants, green, red, blue and amber, with the prompt your turn" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure></div>
-          </div>
+    <section class="catalog-hero container" aria-labelledby="intro-title">
+      <div>
+        <h1 id="intro-title">Play on your watch.</h1>
+        <p>Offline games and useful apps built for the Wear OS round screen.</p>
+        <div class="catalog-nav">
+          <a class="catalog-main-link" href="#available">Browse games</a>
+          <a href="#apps">Find watch apps <span aria-hidden="true">↗</span></a>
         </div>
       </div>
+      <figure class="feature-watch">
+        <a href="/games/crown-darts/"><img src="/assets/games/crown-darts/screenshot-1.webp" width="480" height="480" fetchpriority="high" alt="The Crown Darts game board on a round watch screen"></a>
+        <figcaption><a href="/games/crown-darts/">Crown Darts ↗</a></figcaption>
+      </figure>
     </section>
 
-    <section id="available" class="container section">
-      <div class="section-head"><span class="eyebrow">Available on Google Play · 20</span><h2>Games</h2><p>Arcade, puzzle and skill games for the watch. Free, offline and ad-free.</p></div>
-      <div class="grid">
+    <div class="container catalog-area">
+      <section class="catalog-group" id="apps" aria-labelledby="apps-title">
+        <h2 id="apps-title" class="group-title">Watch Apps</h2>
+        <div class="catalog-grid">
+          <article class="catalog-card">
+            <a class="catalog-art" href="/apps/step-pet/" aria-label="Explore Step Pet">
+              <img src="/assets/apps/step-pet/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/apps/step-pet/">Step Pet</a></h3>
+            <p>Walk to raise a tiny pet on your wrist. A step counter that's actually fun.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.stepapp" aria-label="Step Pet on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/apps/bubble-level/" aria-label="Explore Bubble Level">
+              <img src="/assets/apps/bubble-level/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/apps/bubble-level/">Bubble Level</a></h3>
+            <p>A spirit level on your wrist. Lay the watch flat — green means level.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.level" aria-label="Bubble Level on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+    </div>
 
-        <a class="card" href="/games/beacon/" aria-label="Beacon — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/beacon/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/beacon/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Beacon</div>
-          <p class="card-tagline">Sweep a lighthouse beam to guide ships safely into harbour.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Touch or crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/orbital/" aria-label="Orbital — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/orbital/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/orbital/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Orbital</div>
-          <p class="card-tagline">Release your comet at the right moment to reach the next planet.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Touch or crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/echo/" aria-label="Echo — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/echo/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/echo/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Echo</div>
-          <p class="card-tagline">Explore dark caves in a tiny submarine using sonar.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Touch or crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/firefly/" aria-label="Firefly — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/firefly/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/firefly/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Firefly</div>
-          <p class="card-tagline">Guide a swarm of fireflies into their jars.</p>
-          <div class="card-tags">
-            <span class="tag">Casual</span>
-            <span class="tag">Touch or crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/brick-breaker/" aria-label="Brick Breaker — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/brick-breaker/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/brick-breaker/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Brick Breaker</div>
-          <p class="card-tagline">Move the paddle around the rim and clear the rings of bricks.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-fishing/" aria-label="Crown Fishing — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-fishing/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-fishing/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Fishing</div>
-          <p class="card-tagline">Feel the bite and reel fish in without snapping the line.</p>
-          <div class="card-tags">
-            <span class="tag">Casual</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/rewind/" aria-label="Rewind — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/rewind/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/rewind/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Rewind</div>
-          <p class="card-tagline">Turn the crown to move time. Rewind the traps, reach the exit.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-ace/" aria-label="Crown Ace — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-ace/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-ace/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Ace</div>
-          <p class="card-tagline">Turn the crown to fly. Weave rocks and lasers, graze bullets, beat the bosses.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Shooter</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/asteroid-field/" aria-label="Asteroid Field — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/asteroid-field/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/asteroid-field/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Asteroid Field</div>
-          <p class="card-tagline">Asteroid arcade for Wear OS. Crown to aim. Tap to fire. Survive.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/haptic-beat/" aria-label="Haptic Beat — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/haptic-beat/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/haptic-beat/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Haptic Beat</div>
-          <p class="card-tagline">Haptic rhythm game for Wear OS. Feel each beat on your wrist. No sound needed.</p>
-          <div class="card-tags">
-            <span class="tag">Rhythm</span>
-            <span class="tag">Haptic</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/sphere-defense/" aria-label="Sphere Defense — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/sphere-defense/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/sphere-defense/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Sphere Defense</div>
-          <p class="card-tagline">Tower defense for Wear OS. Crown rotates your shield. Tap to shoot. Survive.</p>
-          <div class="card-tags">
-            <span class="tag">Action</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-snake/" aria-label="Crown Snake — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-snake/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-snake/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Snake</div>
-          <p class="card-tagline">Snake on your wrist. Twist the crown to steer. A classic for Wear OS.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/spell-caster/" aria-label="Spell Caster — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/spell-caster/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/spell-caster/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Spell Caster</div>
-          <p class="card-tagline">Glyph-tracing spell game for Wear OS. Draw symbols. Defend the core.</p>
-          <div class="card-tags">
-            <span class="tag">Action</span>
-            <span class="tag">Touch</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-lockpick/" aria-label="Crown Lockpick — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-lockpick/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-lockpick/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Lockpick</div>
-          <p class="card-tagline">Lockpicking heist for Wear OS. Pick five locks by haptic feel. No looking.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/safecracker/" aria-label="Safecracker — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/safecracker/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/safecracker/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Safecracker</div>
-          <p class="card-tagline">Combination-lock puzzle for Wear OS. Spin the crown. Feel the gate buzz.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/morse-tap/" aria-label="Morse Tap — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/morse-tap/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/morse-tap/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Morse Tap</div>
-          <p class="card-tagline">Learn Morse code by feel. Watch buzzes a word — tap it back. Wear OS game.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Haptic</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-pinball/" aria-label="Crown Pinball — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-pinball/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-pinball/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Pinball</div>
-          <p class="card-tagline">Pinball for your watch. Crown is the paddle. Wear OS arcade, no phone needed.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/crown-darts/" aria-label="Crown Darts — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/crown-darts/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/crown-darts/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Crown Darts</div>
-          <p class="card-tagline">Darts for Wear OS. Crown to aim, time the power, hit the bullseye.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/helix-drop/" aria-label="Helix Drop — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/helix-drop/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/helix-drop/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Helix Drop</div>
-          <p class="card-tagline">Helix for Wear OS. The ball drops — spin the crown to thread the gaps.</p>
-          <div class="card-tags">
-            <span class="tag">Arcade</span>
-            <span class="tag">Crown</span>
-          </div>
-        </a>
-
-        <a class="card" href="/games/memory-buzz/" aria-label="Memory Buzz — open game page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/games/memory-buzz/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/games/memory-buzz/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Memory Buzz</div>
-          <p class="card-tagline">Memory game for Wear OS. Each colour buzzes differently — play by feel.</p>
-          <div class="card-tags">
-            <span class="tag">Puzzle</span>
-            <span class="tag">Brain</span>
-          </div>
-        </a>
-
-      </div>
-    </section>
-
-    <section id="apps" class="container section">
-      <div class="section-head"><span class="eyebrow">Available now · 2</span><h2>Apps</h2><p>Useful tools for your wrist, not games. Free, offline, no ads.</p></div>
-      <div class="grid">
-
-        <a class="card" href="/apps/step-pet/" aria-label="Step Pet — open app page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/apps/step-pet/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/apps/step-pet/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Step Pet</div>
-          <p class="card-tagline">Walk to raise a tiny pet on your wrist. A step counter that's actually fun.</p>
-          <div class="card-tags">
-            <span class="tag">Fitness</span>
-            <span class="tag">Steps</span>
-          </div>
-        </a>
-
-        <a class="card" href="/apps/bubble-level/" aria-label="Bubble Level — open app page">
-          <div class="card-art">
-            <figure class="bezel"><img src="/assets/apps/bubble-level/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async"><span class="sheen"></span></figure>
-            <img class="card-icon" src="/assets/apps/bubble-level/icon-176.webp" alt="" width="44" height="44" loading="lazy" decoding="async">
-          </div>
-          <div class="card-name">Bubble Level</div>
-          <p class="card-tagline">A spirit level on your wrist. Lay the watch flat — green means level.</p>
-          <div class="card-tags">
-            <span class="tag">Tools</span>
-            <span class="tag">Sensor</span>
-          </div>
-        </a>
-
-      </div>
+    <section class="container catalog-area" id="available" aria-labelledby="games-title">
+      <h2 id="games-title" class="catalog-title">Games</h2>
+      <nav class="catalog-nav game-nav" aria-label="Browse by game controls">
+        <a href="#crown">Crown controls</a><a href="#haptics">Haptics</a><a href="#quick">Quick play</a>
+      </nav>
+      <section class="catalog-group" id="crown" aria-labelledby="crown-title">
+        <h3 id="crown-title" class="group-title">Turn the crown</h3>
+        <div class="catalog-grid">
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/rewind/" aria-label="Explore Rewind">
+              <img src="/assets/games/rewind/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/rewind/">Rewind</a></h3>
+            <p>Turn the crown to move time. Rewind the traps, reach the exit.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.rewind" aria-label="Rewind on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-pinball/" aria-label="Explore Crown Pinball">
+              <img src="/assets/games/crown-pinball/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-pinball/">Crown Pinball</a></h3>
+            <p>Pinball for your watch. Crown is the paddle. Wear OS arcade, no phone needed.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.pinball" aria-label="Crown Pinball on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-darts/" aria-label="Explore Crown Darts">
+              <img src="/assets/games/crown-darts/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-darts/">Crown Darts</a></h3>
+            <p>Darts for Wear OS. Crown to aim, time the power, hit the bullseye.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.darts" aria-label="Crown Darts on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-fishing/" aria-label="Explore Crown Fishing">
+              <img src="/assets/games/crown-fishing/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-fishing/">Crown Fishing</a></h3>
+            <p>Feel the bite and reel fish in without snapping the line.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.reel" aria-label="Crown Fishing on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-snake/" aria-label="Explore Crown Snake">
+              <img src="/assets/games/crown-snake/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-snake/">Crown Snake</a></h3>
+            <p>Snake on your wrist. Twist the crown to steer. A classic for Wear OS.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.snake" aria-label="Crown Snake on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/brick-breaker/" aria-label="Explore Brick Breaker">
+              <img src="/assets/games/brick-breaker/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/brick-breaker/">Brick Breaker</a></h3>
+            <p>Move the paddle around the rim and clear the rings of bricks.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.brick" aria-label="Brick Breaker on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/helix-drop/" aria-label="Explore Helix Drop">
+              <img src="/assets/games/helix-drop/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/helix-drop/">Helix Drop</a></h3>
+            <p>Helix for Wear OS. The ball drops — spin the crown to thread the gaps.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.helix" aria-label="Helix Drop on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-ace/" aria-label="Explore Crown Ace">
+              <img src="/assets/games/crown-ace/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-ace/">Crown Ace</a></h3>
+            <p>Turn the crown to fly. Weave rocks and lasers, graze bullets, beat the bosses.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.ace" aria-label="Crown Ace on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/asteroid-field/" aria-label="Explore Asteroid Field">
+              <img src="/assets/games/asteroid-field/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/asteroid-field/">Asteroid Field</a></h3>
+            <p>Asteroid arcade for Wear OS. Crown to aim. Tap to fire. Survive.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.asteroids" aria-label="Asteroid Field on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/sphere-defense/" aria-label="Explore Sphere Defense">
+              <img src="/assets/games/sphere-defense/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/sphere-defense/">Sphere Defense</a></h3>
+            <p>Tower defense for Wear OS. Crown rotates your shield. Tap to shoot. Survive.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.defense" aria-label="Sphere Defense on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+      <section class="catalog-group" id="haptics" aria-labelledby="haptics-title">
+        <h3 id="haptics-title" class="group-title">Play by feel</h3>
+        <div class="catalog-grid">
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/memory-buzz/" aria-label="Explore Memory Buzz">
+              <img src="/assets/games/memory-buzz/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/memory-buzz/">Memory Buzz</a></h3>
+            <p>Memory game for Wear OS. Each colour buzzes differently — play by feel.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.memory" aria-label="Memory Buzz on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/haptic-beat/" aria-label="Explore Haptic Beat">
+              <img src="/assets/games/haptic-beat/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/haptic-beat/">Haptic Beat</a></h3>
+            <p>Haptic rhythm game for Wear OS. Feel each beat on your wrist. No sound needed.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.beat" aria-label="Haptic Beat on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/morse-tap/" aria-label="Explore Morse Tap">
+              <img src="/assets/games/morse-tap/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/morse-tap/">Morse Tap</a></h3>
+            <p>Learn Morse code by feel. Watch buzzes a word — tap it back. Wear OS game.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.morse" aria-label="Morse Tap on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/safecracker/" aria-label="Explore Safecracker">
+              <img src="/assets/games/safecracker/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/safecracker/">Safecracker</a></h3>
+            <p>Combination-lock puzzle for Wear OS. Spin the crown. Feel the gate buzz.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.safecracker" aria-label="Safecracker on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/crown-lockpick/" aria-label="Explore Crown Lockpick">
+              <img src="/assets/games/crown-lockpick/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/crown-lockpick/">Crown Lockpick</a></h3>
+            <p>Lockpicking heist for Wear OS. Pick five locks by haptic feel. No looking.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.lockpick" aria-label="Crown Lockpick on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
+      <section class="catalog-group" id="quick" aria-labelledby="quick-title">
+        <h3 id="quick-title" class="group-title">Quick play</h3>
+        <div class="catalog-grid">
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/beacon/" aria-label="Explore Beacon">
+              <img src="/assets/games/beacon/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/beacon/">Beacon</a></h3>
+            <p>Sweep a lighthouse beam to guide ships safely into harbour.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.beacon" aria-label="Beacon on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/orbital/" aria-label="Explore Orbital">
+              <img src="/assets/games/orbital/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/orbital/">Orbital</a></h3>
+            <p>Release your comet at the right moment to reach the next planet.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.orbital" aria-label="Orbital on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/echo/" aria-label="Explore Echo">
+              <img src="/assets/games/echo/screenshot-2.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/echo/">Echo</a></h3>
+            <p>Explore dark caves in a tiny submarine using sonar.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.echo" aria-label="Echo on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/firefly/" aria-label="Explore Firefly">
+              <img src="/assets/games/firefly/screenshot-3.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/firefly/">Firefly</a></h3>
+            <p>Guide a swarm of fireflies into their jars.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.firefly" aria-label="Firefly on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="catalog-card">
+            <a class="catalog-art" href="/games/spell-caster/" aria-label="Explore Spell Caster">
+              <img src="/assets/games/spell-caster/screenshot-1.webp" alt="" width="480" height="480" loading="lazy" decoding="async">
+            </a>
+            <h3><a href="/games/spell-caster/">Spell Caster</a></h3>
+            <p>Glyph-tracing spell game for Wear OS. Draw symbols. Defend the core.</p>
+            <a class="play-link" href="https://play.google.com/store/apps/details?id=com.zenirl.spell" aria-label="Spell Caster on Google Play">Google Play <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+      </section>
     </section>
 
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <p>&copy; 2026 ZenIRL, the watch division of <a href="https://helpivy.com/" rel="noopener">Helpivy Studio</a> · <a href="/about/">About</a> · <a href="mailto:help@helpivy.com">help@helpivy.com</a></p>
@@ -404,21 +295,5 @@
     </div>
   </footer>
 
-  <script>
-  (function () {
-    var el = document.getElementById('watch-cluster');
-    if (!el) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !window.matchMedia('(pointer: fine)').matches) return;
-    var raf = 0;
-    window.addEventListener('pointermove', function (e) {
-      if (raf) return;
-      raf = requestAnimationFrame(function () {
-        raf = 0;
-        el.style.setProperty('--mx', ((e.clientX / window.innerWidth) * 2 - 1).toFixed(3));
-        el.style.setProperty('--my', ((e.clientY / window.innerHeight) * 2 - 1).toFixed(3));
-      });
-    }, { passive: true });
-  })();
-  </script>
 </body>
 </html>
