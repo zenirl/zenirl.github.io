@@ -1,10 +1,15 @@
 const campaign = new URLSearchParams(window.location.search).get('campaign');
+const source = new Map([
+  ['memory_buzz_x_pattern', 'x'],
+  ['memory_buzz_ig_pattern', 'instagram'],
+  ['memory_buzz_tt_pattern', 'tiktok'],
+]).get(campaign);
 const storeLink = document.querySelector('#memory-buzz .play-link');
 
-if (campaign === 'memory_buzz_x_pattern' && storeLink) {
+if (source && storeLink) {
   const destination = new URL(storeLink.href);
   const referral = new URLSearchParams({
-    utm_source: 'x',
+    utm_source: source,
     utm_medium: 'organic_social',
     utm_campaign: campaign,
   });
